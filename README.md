@@ -138,7 +138,7 @@ I'm a **Computer Science student** at the Open University of Israel building acr
 
 | Project | Highlights |
 |:--------|:-----------|
-| **[Popup](https://github.com/blackhebrewisraeli/Popup)** | Explainable market research · reproducible scans · paper trading · TypeScript, React, Supabase, and TradingView |
+| **[Popup](https://blackhebrewisraeli.github.io/Popup/)** | Explainable market research · reproducible scans · paper trading · TypeScript, React, Supabase, and TradingView |
 | **[Sprachschule](https://github.com/blackhebrewisraeli/Sprachschule-app)** | German-learning PWA · AI tutor · Leitner spaced repetition · translation drills and progress tracking |
 | **[Two-pass Assembler Simulator (ANSI C90)](https://github.com/blackhebrewisraeli/C-Assembler-Simulator)** | Two-pass assembler in strict C90 · modular design · Open University systems project |
 | **[eBPF / BCC Tracing Lab](https://github.com/blackhebrewisraeli/ebpf-bcc-tracing-lab)** | Linux syscall observability with eBPF/BCC · low-level instrumentation |
